@@ -1,6 +1,8 @@
 {
-  "id": "v8",
-  "version": 8,
-  "message": "فيه نسخة جديدة من رفيق المسلم (v8): اتظبطت المسافة فوق الشاشة الرئيسية. حمّلها من الرابط وثبّتها فوق القديمة.",
-  "link": "https://files.instinct.com/xg5in21tnhob"
+  "id": "v9",
+  "version": 9,
+  "message": "فيه نسخة جديدة من رفيق المسلم (v9): التحديث دلوقتي بيتم من جوّه التطبيق من غير روابط. دوس \"تحديث الآن\"، واسمح بالتثبيت من الإعدادات أول مرة، وبعدين دوس \"تثبيت\". النسخة دي بتتثبّت فوق القديمة.",
+  "link": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v9/rafeeq-muslim-v9.apk",
+  "apk": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v9/rafeeq-muslim-v9.apk",
+  "sha256": "608372e8cba37213a6ef1d0af8979214ab0341f8ae49fc278eedfa3e3e39fb68"
 }
