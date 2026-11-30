@@ -1,8 +1,8 @@
 {
-  "id": "v10",
-  "version": 10,
-  "message": "فيه نسخة جديدة من رفيق المسلم (v10): إضافة تنبيه قبل الصلاة، إشعار \"اقتربت صلاة الظهر\" وغيرها قبل الأذان بـ 15 دقيقة، وتقدر تغيّر الوقت أو توقفه من الإعدادات > الأذان والتنبيهات. دوس \"تحديث الآن\" وبعدين \"تثبيت\".",
-  "link": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v10/rafeeq-muslim-v10.apk",
-  "apk": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v10/rafeeq-muslim-v10.apk",
-  "sha256": "f185a36bdbe3aa8edf6c745d82591cc1580a20be880abc34491f985a7cf89b6d"
+  "id": "v11",
+  "version": 11,
+  "message": "تحديث v11 متاح: صوت المعيقلي لآيات الأدعية والقصص، وقسم تحميلاتي، وتحسين تنزيل التحديث. الصوت بيتحمّل من جوه التطبيق. النسخة لسه مش متجربة على أندرويد، وترتيل مش مضاف فيها.",
+  "link": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v11/rafeeq-muslim-v11.apk",
+  "apk": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v11/rafeeq-muslim-v11.apk",
+  "sha256": "61b92fd43cb406949318ecd0697dbc48168654b6d8cbb8ef3b29819b08a1d7a6"
 }
