@@ -1,8 +1,8 @@
 {
-  "id": "v11",
-  "version": 11,
-  "message": "تحديث v11 متاح: صوت المعيقلي لآيات الأدعية والقصص، وقسم تحميلاتي، وتحسين تنزيل التحديث. الصوت بيتحمّل من جوه التطبيق. النسخة لسه مش متجربة على أندرويد، وترتيل مش مضاف فيها.",
-  "link": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v11/rafeeq-muslim-v11.apk",
-  "apk": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v11/rafeeq-muslim-v11.apk",
-  "sha256": "61b92fd43cb406949318ecd0697dbc48168654b6d8cbb8ef3b29819b08a1d7a6"
+  "id": "v13",
+  "version": 13,
+  "message": "تحديث جديد (13): خط الأسئلة أكبر، وحاسبة الزكاة بتجيب سعر الذهب والفضة تلقائي وتقدر تعدله.",
+  "link": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v13/rafeeq-muslim-v13.apk",
+  "apk": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v13/rafeeq-muslim-v13.apk",
+  "sha256": "934a1702c6e9a0dde33bcf3611e45cb61a01e780c23e860fdad06a7e67dc9ead"
 }
