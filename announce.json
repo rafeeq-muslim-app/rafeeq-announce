@@ -1,8 +1,1 @@
-{
-  "id": "v13",
-  "version": 13,
-  "message": "تحديث جديد (13): خط الأسئلة أكبر، وحاسبة الزكاة بتجيب سعر الذهب والفضة تلقائي وتقدر تعدله.",
-  "link": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v13/rafeeq-muslim-v13.apk",
-  "apk": "https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v13/rafeeq-muslim-v13.apk",
-  "sha256": "934a1702c6e9a0dde33bcf3611e45cb61a01e780c23e860fdad06a7e67dc9ead"
-}
+{"id":"v14","version":14,"message":"تحديث جديد (14): زوم المصحف بقى بيكبّر الخط بس، وزرار إغلاق الأذان بيوقف صوته، وتظبيطات في الأزرار والشكل.","link":"https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v14/rafeeq-muslim-v14.apk","apk":"https://github.com/rafeeq-muslim-app/rafeeq-announce/releases/download/v14/rafeeq-muslim-v14.apk","sha256":"a972c3ed779c7028c5213e6ccaaecbb0ff5bfe1efdf2439afc0aa00b599c1811"}
